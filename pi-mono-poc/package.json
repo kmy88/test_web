@@ -1,0 +1,19 @@
+{
+  "name": "pi-mono-poc",
+  "version": "1.0.0",
+  "description": "POC implementation of pi-mono architecture using OpenAI API (Windows 11 compatible)",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/demo.js",
+    "dev": "tsx src/demo.ts"
+  },
+  "dependencies": {
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "tsx": "^4.19.2",
+    "@types/node": "^22.10.7"
+  }
+}
